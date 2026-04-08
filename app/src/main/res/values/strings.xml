@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Retrivo</string>
+    <string name="label_description">Description</string>
+    <string name="label_location">Location</string>
+    <string name="label_posted_by">Posted by</string>
+    <string name="btn_contact_reporter">Contact Reporter</string>
+    <string name="btn_mark_resolved">Mark as Resolved</string>
+    <string name="btn_delete_post">Delete Post</string>
+    <string name="delete_post_title">Delete Post</string>
+    <string name="delete_post_message">Are you sure you want to delete this resolved post? This action cannot be undone.</string>
+    <string name="msg_error_item_id">Error: Item ID missing</string>
+    <string name="msg_load_failed">Failed to load item</string>
+    <string name="msg_delete_success">Post deleted successfully</string>
+    <string name="msg_resolved_success">Marked as resolved!</string>
+
+    <!-- Report Item Strings -->
+    <string name="title_report_item">Report an Item</string>
+    <string name="label_what_happened">What happened?</string>
+    <string name="type_lost_long">I LOST SOMETHING</string>
+    <string name="type_found_long">I FOUND SOMETHING</string>
+    <string name="label_item_details">Item Details</string>
+    <string name="hint_item_title">Item Title</string>
+    <string name="hint_category">Category</string>
+    <string name="hint_location_question">Where did it happen?</string>
+    <string name="label_add_photo">Add Photo</string>
+    <string name="btn_tap_to_upload">Tap to upload image</string>
+    <string name="btn_post_report">Post Report</string>
+    <string name="dialog_discard_title">Discard Changes?</string>
+    <string name="dialog_discard_message">You have unsaved information. Are you sure you want to quit reporting?</string>
+    <string name="btn_discard">Discard</string>
+    <string name="btn_stay">Stay</string>
+</resources>

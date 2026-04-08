@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Modern Material 3 Inspired Palette -->
+    <color name="colorPrimary">#0061A4</color>
+    <color name="colorPrimaryContainer">#D1E4FF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnPrimaryContainer">#001D36</color>
+
+    <color name="colorSecondary">#535F70</color>
+    <color name="colorSecondaryContainer">#D7E3F7</color>
+    <color name="colorOnSecondaryContainer">#101C2B</color>
+
+    <color name="colorError">#BA1A1A</color>
+    <color name="colorSuccess">#2E7D32</color>
+
+    <!-- Semantic Colors Light -->
+    <color name="bg_app">#FDFBFF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_main">#1A1C1E</color>
+    <color name="text_sub">#42474E</color>
+    <color name="text_hint">#72777F</color>
+
+    <!-- Decorative -->
+    <color name="divider">#C2C7CF</color>
+    <color name="chip_bg">#E0E2EC</color>
+    <color name="footer_bg">#FFFFFF</color>
+</resources>

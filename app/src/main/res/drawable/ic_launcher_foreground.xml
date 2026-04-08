@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Magnifying glass circle -->
+    <path
+        android:strokeColor="#ffffff"
+        android:strokeWidth="14"
+        android:pathData="M94,94m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0" />
+    <!-- Handle -->
+    <path
+        android:strokeColor="#ffffff"
+        android:strokeWidth="14"
+        android:strokeLineCap="round"
+        android:pathData="M120,120L148,148" />
+    <!-- Location pin circle -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M94,88m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <!-- Location pin bottom -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M94,100Q85,113 94,124Q103,113 94,100Z" />
+    <!-- Green check badge -->
+    <path
+        android:fillColor="#34A853"
+        android:pathData="M148,56m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <!-- Checkmark polyline -->
+    <path
+        android:strokeColor="#ffffff"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M139,56L146,64L158,46" />
+</vector>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Material 3 Inspired Dark Palette -->
+    <color name="colorPrimary">#A0C9FF</color>
+    <color name="colorPrimaryContainer">#00497D</color>
+    <color name="colorOnPrimary">#003258</color>
+    <color name="colorOnPrimaryContainer">#D1E4FF</color>
+
+    <color name="colorSecondary">#BBC7DB</color>
+    <color name="colorSecondaryContainer">#3B4858</color>
+    <color name="colorOnSecondaryContainer">#D7E3F7</color>
+
+    <color name="colorError">#FFB4AB</color>
+    <color name="colorSuccess">#81C784</color>
+
+    <!-- Semantic Colors Dark -->
+    <color name="bg_app">#1A1C1E</color>
+    <color name="bg_card">#2F3033</color>
+    <color name="text_main">#E2E2E6</color>
+    <color name="text_sub">#C2C7CF</color>
+    <color name="text_hint">#8E9199</color>
+
+    <!-- Decorative -->
+    <color name="divider">#42474E</color>
+    <color name="chip_bg">#42474E</color>
+
+    <!-- Using a slightly lighter color for the floating footer to make it pop in dark mode -->
+    <color name="footer_bg">#2F3033</color>
+</resources>
